@@ -20,7 +20,7 @@ function e($x) { return htmlspecialchars((string)$x, ENT_QUOTES, 'UTF-8'); }
 <html lang="pt-BR">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HelpDesk Escolar</title><link rel="stylesheet" href="estilo.css"></head>
 <body>
-<header><h1>🖥️ HelpDesk Escolar</h1><p>Sistema de chamados de suporte técnico</p></header>
+<header><h1>🖥️ HelpDesk Escolar</h1><p>Sistema de chamados de suporte técnico - v2</p></header>
 <main>
 <section class="resumo"><div><strong><?= $total ?></strong><span>Total</span></div><div><strong><?= $abertos ?></strong><span>Abertos</span></div><div><strong><?= $resolvidos ?></strong><span>Resolvidos</span></div></section>
 <section class="painel"><h2>Abrir chamado</h2><form method="post"><label>Título<input name="titulo" maxlength="150" required placeholder="Ex.: Impressora não imprime"></label><label>Descrição<textarea name="descricao" required placeholder="Descreva o problema"></textarea></label><button type="submit">Cadastrar chamado</button></form></section>
